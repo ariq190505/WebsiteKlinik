@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KlinikAPI", "KlinikAPI\KlinikAPI.csproj", "{72BEF336-69FE-2C7E-5F6A-297E18AB372D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{72BEF336-69FE-2C7E-5F6A-297E18AB372D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72BEF336-69FE-2C7E-5F6A-297E18AB372D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72BEF336-69FE-2C7E-5F6A-297E18AB372D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72BEF336-69FE-2C7E-5F6A-297E18AB372D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73940BB6-FDB7-4D1C-95FB-067BC0C282DB}
+	EndGlobalSection
+EndGlobal
